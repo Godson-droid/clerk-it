@@ -1,11 +1,11 @@
 {
-  "ts": "2026-11-30T22:31:39Z",
-  "block": 30865383,
-  "spot_usdt_per_whsk": 0.07966606832490954,
+  "ts": "2026-11-30T22:46:43Z",
+  "block": 30865835,
+  "spot_usdt_per_whsk": 0.0796816887072407,
   "anchor_usdt_per_whsk": 0.07966134161525505,
   "twap_tick": -301625,
-  "deviation_bps": 0.593350495816658,
-  "gas_per_fill_usdt": 0.004259315028570146,
+  "deviation_bps": 2.554199009592306,
+  "gas_per_fill_usdt": 0.004260150166171562,
   "leader": null,
   "clerks": {
     "A": {
