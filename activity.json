@@ -1,20 +1,41 @@
 {
-  "generated_at": "2026-11-30T23:05:09Z",
-  "log_records": 1804,
+  "generated_at": "2026-11-30T23:20:13Z",
+  "log_records": 1807,
   "today": {
     "date": "2026-11-30",
     "entries": 0,
     "exits": 0
   },
   "last_cycle": {
-    "ts": "2026-11-30T23:01:40Z",
-    "block": 30866283,
-    "spot": 0.07968740947694795,
-    "anchor": 0.07966134161525505,
-    "deviation_bps": 3.272335258777126,
+    "ts": "2026-11-30T23:16:39Z",
+    "block": 30866733,
+    "spot": 0.0797022844712105,
+    "anchor": 0.07966930774941658,
+    "deviation_bps": 4.139200242285757,
     "leader": null
   },
   "items": [
+    {
+      "ts": "2026-11-30T23:16:39Z",
+      "kind": "pass",
+      "clerk": null,
+      "title": "Cycle check, all clerks passed",
+      "detail": "Deviation +4.1 bps sat inside every entry band (the tightest is Clerk A at 75 bps), so no clerk acted."
+    },
+    {
+      "ts": "2026-11-30T23:11:39Z",
+      "kind": "pass",
+      "clerk": null,
+      "title": "Cycle check, all clerks passed",
+      "detail": "Deviation +3.0 bps sat inside every entry band (the tightest is Clerk A at 75 bps), so no clerk acted."
+    },
+    {
+      "ts": "2026-11-30T23:06:37Z",
+      "kind": "pass",
+      "clerk": null,
+      "title": "Cycle check, all clerks passed",
+      "detail": "Deviation +2.3 bps sat inside every entry band (the tightest is Clerk A at 75 bps), so no clerk acted."
+    },
     {
       "ts": "2026-11-30T23:01:40Z",
       "kind": "pass",
@@ -49,27 +70,6 @@
       "clerk": null,
       "title": "Cycle check, all clerks passed",
       "detail": "Deviation +0.6 bps sat inside every entry band (the tightest is Clerk A at 75 bps), so no clerk acted."
-    },
-    {
-      "ts": "2026-11-30T22:36:44Z",
-      "kind": "pass",
-      "clerk": null,
-      "title": "Cycle check, all clerks passed",
-      "detail": "Deviation +0.6 bps sat inside every entry band (the tightest is Clerk A at 75 bps), so no clerk acted."
-    },
-    {
-      "ts": "2026-11-30T22:31:39Z",
-      "kind": "pass",
-      "clerk": null,
-      "title": "Cycle check, all clerks passed",
-      "detail": "Deviation +0.6 bps sat inside every entry band (the tightest is Clerk A at 75 bps), so no clerk acted."
-    },
-    {
-      "ts": "2026-11-30T22:26:40Z",
-      "kind": "pass",
-      "clerk": null,
-      "title": "Cycle check, all clerks passed",
-      "detail": "Deviation +0.0 bps sat inside every entry band (the tightest is Clerk A at 75 bps), so no clerk acted."
     },
     {
       "ts": "2026-11-25T16:51:38Z",
