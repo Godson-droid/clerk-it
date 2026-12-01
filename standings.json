@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-01T03:16:40Z",
-  "block": 30873933,
-  "spot_usdt_per_whsk": 0.07945118622671311,
-  "anchor_usdt_per_whsk": 0.07943861296060478,
-  "twap_tick": -301653,
-  "deviation_bps": 1.5827650609367971,
-  "gas_per_fill_usdt": 0.004247826441653995,
+  "ts": "2026-12-01T03:31:39Z",
+  "block": 30874383,
+  "spot_usdt_per_whsk": 0.07955650646107523,
+  "anchor_usdt_per_whsk": 0.07945450147758303,
+  "twap_tick": -301651,
+  "deviation_bps": 12.838162922836904,
+  "gas_per_fill_usdt": 0.004253457346585836,
   "leader": null,
   "clerks": {
     "A": {
